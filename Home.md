@@ -9,7 +9,7 @@ Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/buco/buco_2.png)
 ### Selezionando il comando Chamfer creare un ottagono poartendo dal vertice in cui si incontrano le diagonali del quadrato. 
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/buco/buco_3.png)
-### Selezioanre Polygon e con il comando Remove eliminare l'ottagono creato.
+### Selezionare Polygon e con il comando Remove eliminare l'ottagono creato.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/buco/buco_4.png)
 ### Selezionando i Border dell'ottagono da entrambe le parti del box iniziale creare le pareti del buco con il comando Bridge.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/buco/buco_5.png)
@@ -57,4 +57,4 @@ Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’
 ### Applicare il modificatore Turbosmooth.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/vite/vite_9.png)
 ### Risultato finale
-https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/26.png
+![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/26.png)
