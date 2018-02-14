@@ -34,7 +34,7 @@ Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/schienale/schienale_3.png )
 ### Applicare loops di sostegno lungo i bordi dell'elemento.
 ### Applicare Turbosmooth.
-## 4. Modellazione di una vite: 122620 (Da utizzare sotto la seduta)
+## 4. Modellazione di una vite: 122620 (Da utilizzare sotto la seduta)
 ### Partire da un Box.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/vite/vite_1.png)
 ### Applicare Edit poly.
