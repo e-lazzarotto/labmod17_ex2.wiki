@@ -1,5 +1,5 @@
 # Modellazione di una sedia: Jokkmokk, IKEA
-###Disposizione delle foto nell’area di lavoro.
+### Disposizione delle foto nell’area di lavoro.
 Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’alto, frontale, laterale) e disporre le immagini sui tre piani x,y,x.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/4.png)
 ## 1. Modellazione di un buco senza boleane (Necessario per i fori delle viti).
