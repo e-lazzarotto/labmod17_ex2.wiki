@@ -1,4 +1,7 @@
 # Modellazione di una sedia: Jokkmokk, IKEA
+###Disposizione delle foto nell’area di lavoro.
+Realizzare le tre foto dell’oggetto evidenziando i tre punti di vista (dall’alto, frontale, laterale) e disporre le immagini sui tre piani x,y,x.
+![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/4.png)
 ## 1. Modellazione di un buco senza boleane (Necessario per i fori delle viti).
 ### Partire da un Box, applicare Edit poly e inserire 3 loop verticali (equidistanti) e 3 loop orizzontali (equidistanti).
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/buco/buco_1.png)
@@ -53,3 +56,5 @@
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/vite/vite_8.png)
 ### Applicare il modificatore Turbosmooth.
 ![](https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/vite/vite_9.png)
+### Risultato finale
+https://github.com/e-lazzarotto/labmod17_ex2/blob/master/img/tutorial/26.png
